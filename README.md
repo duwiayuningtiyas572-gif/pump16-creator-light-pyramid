@@ -19,18 +19,20 @@ Strategy — creator-light early probes, tight cuts, pyramid on proof:
 - Probe size 0.1 SOL, capped by the harness at 1% of real reserve.
 - Cut fast: -12% stop, 180-second time stop without +10%, and a
   flow-stall exit when no buy has printed for 120 seconds.
-- Add only to proven positions: +20% PnL with live buyer flow earns
-  pyramid adds of up to 0.4 SOL, at most 2 SOL total cost per coin.
+- Add only to proven positions: +35% PnL with live buyer flow earns
+  pyramid adds of up to 0.4 SOL, at most 1.2 SOL total cost per coin.
 - Bank into strength: sell half at +25%, half of the rest at +80%, and
   trail out after a +40% peak falls 25%.
 - Equity guard: probe size halves past 18% drawdown and new probes stop
   past 30%.
 
-Local backtest on the published dev window (128,058 events, own simulator
-mirroring latency, fees and caps): +0.97 SOL on 10 SOL capital, 221 fills
-across 77 coins, max drawdown 13%. Disjoint 6-hour slices of that window:
--0.24, -0.36, -0.28 and +1.84 SOL — the edge is a right-tail lottery, so
-the bot keeps probes small, cuts losers quickly and only presses winners.
+Local backtest on the published dev window (128,058 events): the kit's own
+grade-local reports +0.44 SOL on 10 SOL capital, 194 fills across 77 coins,
+max drawdown 7.6%, guardrails met. An independent simulator mirroring
+latency, fees and caps gives +0.87 SOL; disjoint 6-hour slices of that
+window give -0.55, -0.06, -0.25 and +1.73 SOL — the edge is a right-tail
+lottery, so the bot keeps probes small, cuts losers quickly and only
+presses proven winners.
 
 ## Run it
 

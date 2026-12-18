@@ -22,8 +22,8 @@ const P = {
   entryAgeMax: 900, // seconds since CreateEvent
   probe: 0.1, // SOL, further capped at 1% of real reserve by the harness
   minAmt: 0.011,
-  maxCost: 2.0, // SOL per coin including adds
-  addPnl: 0.2, // add only to positions already up this much
+  maxCost: 1.2, // SOL per coin including adds
+  addPnl: 0.35, // add only to positions already up this much
   addSize: 0.4,
   maxAdds: 8,
   addCooldown: 15, // seconds between adds
